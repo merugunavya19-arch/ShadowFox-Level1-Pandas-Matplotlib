@@ -48,4 +48,6 @@ Python scripts / Jupyter notebooks
 📖 Conclusion
 This repository serves as a simple learning resource for beginners who want to build a strong foundation in Pandas and Matplotlib before exploring advanced Data Science and Machine Learning concepts.
 
-Author:Mounika Kancharla Internship: ShadowFox Level 1: Pandas & Matplotlib
+Author:Navya Sri Merugu
+
+Internship: ShadowFox Level 1- Pandas & Matplotlib
